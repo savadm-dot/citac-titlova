@@ -39,3 +39,9 @@ Android: the app CitacTitlova_Android_v1.0.apk reads subtitles from the phone sc
 Note: the program interface is in Serbian.
 
 Author: Dalibor Savić, Serbia.
+
+## Autorska prava / Copyright
+
+© 2026 Dalibor Savić. Sva prava zadržana. Besplatno za ličnu upotrebu; zabranjeno menjanje, prodaja i objavljivanje pod drugim imenom. Detalji u fajlu LICENSE.
+
+© 2026 Dalibor Savić. All rights reserved. Free for personal use; modifying, selling or publishing under another name is not allowed. See the LICENSE file.
